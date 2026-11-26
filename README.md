@@ -12,6 +12,14 @@ Customer churn is a major challenge for subscription-based businesses. Losing ex
 
 ChurnIQ addresses this problem through machine learning and interactive analytics. It combines predictive modeling with explainable AI to help understand which customer characteristics are associated with churn and identify customers who may require retention attention.
 
+## 📸 Dashboard Gallery
+
+Explore all 23 screenshots covering the six major sections of ChurnIQ:
+
+**[View Complete Dashboard Gallery →](GALLERY.md)**
+
+The gallery includes Business Overview, Churn Analytics, Individual Customer Prediction, Batch Prediction, Retention Priority, and Explainable AI.
+
 ## Key Features
 
 - **Exploratory Data Analysis:** Interactive analysis of customer demographics, tenure, contracts, services, and churn patterns.
