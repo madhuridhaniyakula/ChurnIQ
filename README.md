@@ -202,4 +202,27 @@ For Windows PowerShell:
 ### 4. Install dependencies
 
 ```bash
-pip install pandas numpy matplotlib seaborn plotly scikit-learn streamlit joblib xgboost shap
+pip install pandas numpy matplotlib seaborn plotly scikit-learn streamlit joblib xgboost shap jupyter
+```
+
+### 5. Run the dashboard
+
+```bash
+python -m streamlit run dashboard/app.py
+```
+
+The Streamlit application will open in your browser.
+
+## Future Enhancements
+
+- Evaluate the model on a completely untouched holdout dataset.
+- Introduce cost-sensitive retention optimization.
+- Add customer segmentation and retention campaign analytics.
+- Explore probability calibration.
+- Deploy the dashboard to a cloud platform.
+
+## Project Objective
+
+ChurnIQ demonstrates practical skills in machine learning, data preprocessing, model evaluation, threshold optimization, explainable AI, and interactive dashboard development.
+
+**Built as a portfolio project to explore how predictive analytics can support customer retention decisions.**
