@@ -1,0 +1,46 @@
+Feature,Mean_Absolute_SHAP
+cat__Contract_Month-to-month,0.5844385498520411
+num__tenure,0.47844244919011536
+num__MonthlyCharges,0.27091243473093585
+num__TotalCharges,0.2573408919880707
+cat__InternetService_Fiber optic,0.2512233373219593
+cat__Contract_Two year,0.2287099147908758
+cat__OnlineSecurity_No,0.22031742719366065
+cat__TechSupport_No,0.18193728824224623
+cat__PaymentMethod_Electronic check,0.1708442311922457
+cat__MultipleLines_No,0.12470953412194698
+cat__PaperlessBilling_No,0.11544807793846017
+cat__OnlineBackup_No,0.07639899607251283
+cat__InternetService_DSL,0.05185750062832667
+cat__Dependents_No,0.04782276953255445
+cat__StreamingTV_Yes,0.04663178233050661
+cat__PaymentMethod_Mailed check,0.046409972999413726
+cat__StreamingMovies_Yes,0.04627388823525396
+num__SeniorCitizen,0.04520553922247446
+cat__Contract_One year,0.035871901143419864
+cat__StreamingTV_No,0.034607113659236355
+cat__gender_Female,0.03219580774638332
+cat__PaymentMethod_Credit card (automatic),0.026630559021622563
+cat__PaymentMethod_Bank transfer (automatic),0.023921877043034584
+cat__PhoneService_No,0.020799859864703698
+cat__StreamingMovies_No,0.020090254773298996
+cat__DeviceProtection_No,0.017846973963095418
+cat__PaperlessBilling_Yes,0.016766547969125297
+cat__Dependents_Yes,0.014097154883469925
+cat__OnlineSecurity_Yes,0.01330913963235993
+cat__InternetService_No,0.012970057089774239
+cat__Partner_No,0.01263290465250611
+cat__TechSupport_Yes,0.012554566737756734
+cat__MultipleLines_Yes,0.011389373282321808
+cat__DeviceProtection_Yes,0.01116630463015172
+cat__Partner_Yes,0.010713975579840678
+cat__OnlineBackup_Yes,0.008663013396501383
+cat__gender_Male,0.006916889338063393
+cat__PhoneService_Yes,0.0060966720037395165
+cat__TechSupport_No internet service,0.0
+cat__OnlineBackup_No internet service,0.0
+cat__OnlineSecurity_No internet service,0.0
+cat__MultipleLines_No phone service,0.0
+cat__DeviceProtection_No internet service,0.0
+cat__StreamingMovies_No internet service,0.0
+cat__StreamingTV_No internet service,0.0

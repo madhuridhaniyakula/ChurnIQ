@@ -1,0 +1,6 @@
+{
+    "model": "XGBoost",
+    "threshold": 0.55,
+    "positive_class": "Churn",
+    "random_state": 42
+}
