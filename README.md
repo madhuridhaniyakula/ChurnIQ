@@ -14,11 +14,9 @@ ChurnIQ addresses this problem through machine learning and interactive analytic
 
 ## 📸 Dashboard Gallery
 
-Explore all 23 screenshots covering the six major sections of ChurnIQ:
+Explore all 23 screenshots covering the six major sections of ChurnIQ.
 
-**[View Complete Dashboard Gallery →](GALLERY.md)**
-
-The gallery includes Business Overview, Churn Analytics, Individual Customer Prediction, Batch Prediction, Retention Priority, and Explainable AI.
+[View Complete Dashboard Gallery](GALLERY.md)
 
 ## Key Features
 
